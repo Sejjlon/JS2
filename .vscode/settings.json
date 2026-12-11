@@ -1,0 +1,9 @@
+{
+  "npm.enableScriptExplorer": true,
+  "npm.scriptExplorerAction": "run",
+  "editor.fontSize": 15,
+  "terminal.integrated.fontSize": 14,
+  "editor.minimap.enabled": false,
+  "workbench.startupEditor": "none",
+  "security.workspace.trust.enabled": true
+}

@@ -1,0 +1,32 @@
+{
+  "name": "lab02-jezyki-skryptowe",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "kolejnosc": "node src/kolejnosc.js",
+    "zagadka": "node src/zagadka.js",
+    "awaria": "node src/awaria.js",
+    "sprawdz-rozmiar": "node src/sprawdz-rozmiar.js",
+    "wersje": "node src/wersje.js",
+    "wersje-all": "node src/wersje-all.js",
+    "wersje-allsettled": "node src/wersje-allsettled.js",
+    "wersje-allsettled-1ms": "node src/wersje-allsettled.js 1",
+    "wersje-foreach": "node src/wersje-foreach.js",
+    "generuj-log": "node src/generuj-log.js",
+    "analiza": "node src/analiza.js",
+    "analiza-readfile": "node src/analiza-readfile.js",
+    "spakuj": "node src/spakuj.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "semver": "^7.8.6"
+  },
+  "files": [
+    "src"
+  ]
+}

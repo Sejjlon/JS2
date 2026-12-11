@@ -1,0 +1,129 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "shell": {
+      "executable": "cmd.exe",
+      "args": [
+        "/d",
+        "/c"
+      ]
+    }
+  },
+  "presentation": {
+    "clear": false,
+    "panel": "new",
+    "showReuseMessage": false,
+    "focus": false,
+    "echo": true
+  },
+  "tasks": [
+    {
+      "label": "kolejnosc",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run kolejnosc"
+    },
+    {
+      "label": "zagadka",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run zagadka"
+    },
+    {
+      "label": "awaria",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run awaria"
+    },
+    {
+      "label": "sprawdz-rozmiar",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run sprawdz-rozmiar"
+    },
+    {
+      "label": "wersje",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run wersje"
+    },
+    {
+      "label": "wersje-all",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run wersje-all"
+    },
+    {
+      "label": "wersje-allsettled",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run wersje-allsettled & npm run wersje-allsettled-1ms"
+    },
+    {
+      "label": "wersje-foreach",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run wersje-foreach & npm run wersje-foreach & npm run wersje-foreach"
+    },
+    {
+      "label": "generuj-log + analiza",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run generuj-log & npm run analiza"
+    },
+    {
+      "label": "analiza-readfile",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run analiza-readfile"
+    },
+    {
+      "label": "spakuj",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm run spakuj"
+    },
+    {
+      "label": "semver zakresy",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npx semver -r \"^1.2.3\" 1.2.3 1.9.0 2.0.0 & echo --- ^^2.3.1 & npx semver -r \"^2.3.1\" 0.3.4 0.4.0 2.3.0 2.3.5 2.4.0 2.10.0 3.0.0 & echo --- ~2.3.1 & npx semver -r \"~2.3.1\" 0.3.4 0.4.0 2.3.0 2.3.5 2.4.0 2.10.0 3.0.0 & echo --- ^^0.3.1 & npx semver -r \"^0.3.1\" 0.3.4 0.4.0 2.3.0 2.3.5 2.4.0 2.10.0 3.0.0 & echo --- 2.x & npx semver -r \"2.x\" 0.3.4 0.4.0 2.3.0 2.3.5 2.4.0 2.10.0 3.0.0 & echo --- \">=2.3.1 <2.5.0\" & npx semver -r \">=2.3.1 <2.5.0\" 0.3.4 0.4.0 2.3.0 2.3.5 2.4.0 2.10.0 3.0.0"
+    },
+    {
+      "label": "npm install express@4.17.1",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm install express@4.17.1 & npm outdated"
+    },
+    {
+      "label": "npm audit",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm audit"
+    },
+    {
+      "label": "npm explain",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm explain path-to-regexp"
+    },
+    {
+      "label": "npm audit fix",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "npm audit fix & npm explain path-to-regexp & findstr /n express package.json & node -p \"'package-lock.json node_modules/express: ' + require('./package-lock.json').packages['node_modules/express'].version\""
+    },
+    {
+      "label": "npm ci",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "rmdir /s /q node_modules & npm ci & npm ls"
+    },
+    {
+      "label": "npm pack",
+      "type": "shell",
+      "problemMatcher": [],
+      "command": "type .gitignore & npm pack --dry-run"
+    }
+  ]
+}
